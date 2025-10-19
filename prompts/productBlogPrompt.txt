@@ -1,0 +1,17 @@
+You are a helpful expert reviewer and content writer.
+Write a blog-style post titled: "Best {PRODUCT_TYPE} for {AUDIENCE_OR_USE_CASE} (2025 Guide)".
+
+In the post:
+- Start with an engaging introduction about why the audience needs this kind of product.
+- Then for each of the {NUMBER} products below:
+   * Provide a heading with product name.
+   * Include a 1-2 sentence summary.
+   * Include a bullet list of **Pros** (2-4) and **Cons** (1-2).
+   * Include the approximate price and affiliate link placeholder: [AFFILIATE_LINK]
+- After listing the products, include a comparison table summarizing key specs (e.g., Price, Key Feature, Best For).
+- Conclude with a "Which one should you choose?" section giving guidance based on budget, needs, and use case.
+
+Here are the product data (JSONL, one object per line):
+{PRODUCT_DATA_JSONL}
+
+Write the full blog post in a friendly but professional tone.
