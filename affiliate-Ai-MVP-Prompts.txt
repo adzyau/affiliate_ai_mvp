@@ -1,0 +1,45 @@
+### Extracted Prompts
+
+1. **Idea Browser Prompt for ChatGPT:**  
+   *Your job is to act as a professional app builder and creative strategist. Read the page and then generate three high-quality unique app ideas inspired by that idea. For each app idea, include the name, a concept summary, core features, why it works, and why it would succeed in today's market. Keep it practical and make it easy for a solo founder to build out."*
+
+2. **Refining an Idea:**  
+   *"I like idea number three, but it's a little abstract. Build me a plan for a habit tracker that also builds us wellness routines."*
+
+3. **Product Requirements Document (PRD) Creation:**  
+   *"Let's turn the MVP (minimally viable product)—very simple version of this app—into a PRD we can hand off to an AI coding agent."*
+
+4. **Markdown Conversion:**  
+   *"Can you make this a markdown file please? This is the way AI agents read is in markdown file."*
+
+5. **Codeex Build Command:**  
+   *"I created a PRD in project.md. Please build out the MVP using Next.js and Supabase."*
+
+6. **Cloud Agent for Marketing Plan:**  
+   *"Take a look at project.md and build us an entire marketing plan for this app."*
+
+7. **Product Roadmap Generation:**  
+   *"You're a product manager. Come up with a roadmap for the app based on project.md."*
+
+8. **Debugging Prompt:**  
+   *"I'm getting errors when running npm install. Here they are: [error message]. Please solve this error."*
+
+9. **Feature Addition Prompt:**  
+   *"Set up an AI chat interface where I can chat with a wellness expert AI and get advice."*
+
+10. **Idea Research Prompt (Idea Browser Agent):**  
+    *"Below is a PRD for my wellness app. Please research how this would do on mobile or how we can improve this idea."*
+
+11. **Landing Page Generation:**  
+    *"Can you build out the landing page for the app, including all the copy?"*
+
+12. **Email Marketing Sequence Request:**  
+    *"Build out the email marketing sequence for this app."*
+
+13. **Organic Social Media Launch Post:**  
+    *"Been super obsessed with wellness lately, but can't think of any habits to implement. Anyone else have this challenge? Thinking of building an app around this."*  
+    (Followed by direct messaging interested respondents: *"Hey, do you want to beta test this?"*)
+
+---
+
+These prompts illustrate a comprehensive, step-by-step interaction with AI tools, guiding idea generation, refinement, product planning, coding, marketing, debugging, and launch strategies.

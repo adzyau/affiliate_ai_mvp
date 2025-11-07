@@ -36,7 +36,7 @@ export function AppHeader() {
             className="rounded-lg border border-slate-700 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-primary hover:text-white disabled:cursor-not-allowed disabled:opacity-60"
             disabled={working}
           >
-            {working ? 'Signing out…' : 'Sign out'}
+            {working ? 'Signing out...' : 'Sign out'}
           </button>
         </div>
       ) : (

@@ -102,7 +102,7 @@ export function AuthForm() {
           className="w-full rounded-lg bg-primary px-4 py-3 text-base font-semibold text-white transition hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-60"
           disabled={busy}
         >
-          {busy ? 'Please wait…' : mode === 'signin' ? 'Sign in' : 'Create account'}
+          {busy ? 'Please wait...' : mode === 'signin' ? 'Sign in' : 'Create account'}
         </button>
 
         {message && (

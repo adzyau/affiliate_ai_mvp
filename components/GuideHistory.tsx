@@ -70,7 +70,7 @@ export function GuideHistory() {
           className="rounded-lg border border-slate-700 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-primary hover:text-white disabled:cursor-not-allowed disabled:opacity-60"
           disabled={loading}
         >
-          {loading ? 'Refreshing…' : 'Refresh'}
+          {loading ? 'Refreshing...' : 'Refresh'}
         </button>
       </div>
 
@@ -96,7 +96,7 @@ export function GuideHistory() {
               <div>
                 <p className="text-base font-semibold text-white">{item.topic}</p>
                 <p className="text-xs uppercase tracking-wide text-slate-500">
-                  {item.source.toUpperCase()} • {item.tone} tone • {item.product_count} products
+                  {item.source.toUpperCase()} - {item.tone} tone - {item.product_count} products
                 </p>
               </div>
               <div className="text-xs text-slate-400">
